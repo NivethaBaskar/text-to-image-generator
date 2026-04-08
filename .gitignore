@@ -1,0 +1,38 @@
+# Generated images
+generated_image.png
+*.png
+*.jpg
+*.jpeg
+
+# Streamlit cache
+.streamlit/
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Python virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# HF model cache
+models/
+.huggingface/
+
+# Logs
+*.log
